@@ -8,6 +8,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="AssetRipper.CIL" Version="1.2.2" />
+		<PackageReference Include="AssetRipper.Tpk" Version="2.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
